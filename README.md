@@ -9,7 +9,11 @@ If a search interface shows five vehicles, which visual descriptors put the most
 | Shape | 16.7% | 17.0% | 0.228 |
 | Combined | 31.7% | **27.0%** | 0.295 |
 
-Texture ranked relevant images best across the full list. Combining the descriptors returned 81 relevant results across 300 first-page slots, four more than texture alone. This small difference warrants evaluation on a larger collection before choosing a configuration.
+Texture led on mean average precision across the full gallery. The small differences warrant evaluation on a larger collection.
+
+## Choosing the retrieval metric
+
+For a single suggested match, texture returned the correct category on 22 of 60 queries, compared with 19 for the combined descriptors. For a five-image results page the ranking reverses. The combined descriptors returned 81 relevant images, compared with 77 for texture. Choose the metric that reflects how many results a user actually sees.
 
 ## Reproduce offline
 
